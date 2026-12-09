@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ Copyright (c) 2026 UltraBat contributors
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+
+<resources>
+    <string name="app_name" translatable="false">UltraBat</string>
+    <string name="value_unknown" translatable="false">—</string>
+    <string name="no_data">No battery data</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Мощность -->
+    <string name="power_title">Battery power</string>
+    <string name="power_average">average over 10 s: %1$s</string>
+
+    <!-- Разделы и строки -->
+    <string name="section_charging">Charging</string>
+    <string name="section_battery">Battery</string>
+    <string name="label_fast_charging">Fast charging</string>
+    <string name="label_charge_rate">Charge rate</string>
+    <string name="label_time_to_full">Time to full</string>
+    <string name="label_level">Level</string>
+    <string name="label_temperature">Temperature</string>
+    <string name="label_health">Health</string>
+
+    <!-- Значения -->
+    <string name="status_charging">Charging</string>
+    <string name="status_discharging">Discharging</string>
+    <string name="status_full">Full</string>
+    <string name="status_not_charging">Not charging</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="source_ac">Charger</string>
+    <string name="source_usb">USB</string>
+    <string name="source_wireless">Wireless</string>
+    <string name="source_dock">Dock</string>
+    <string name="source_none">Not connected</string>
+    <string name="health_good">Good</string>
+    <string name="health_overheat">Overheat</string>
+    <string name="health_dead">Dead</string>
+    <string name="health_over_voltage">Over voltage</string>
+    <string name="health_failure">Failure</string>
+    <string name="health_cold">Cold</string>
+    <string name="health_unknown">Unknown</string>
+    <string name="thermal_none">no throttling</string>
+    <string name="thermal_light">light throttling</string>
+    <string name="thermal_moderate">moderate throttling</string>
+    <string name="thermal_severe">severe throttling</string>
+    <string name="thermal_critical">critical throttling</string>
+
+    <!-- Единицы -->
+    <string name="value_ma">%1$s mA</string>
+    <string name="value_level_capacity">%1$d%% of ~%2$s mAh</string>
+    <string name="value_v">%1$s V</string>
+    <string name="value_w">%1$s W</string>
+    <string name="value_celsius">%1$s °C</string>
+    <string name="value_percent">%1$d%%</string>
+    <string name="value_percent_per_hour">%1$s%%/h</string>
+    <string name="duration_h_min">%1$d h %2$02d min</string>
+    <string name="duration_min">%1$d min</string>
+
+    <!-- Замер с выключенным экраном -->
+    <string name="measure_title">Measurement with the screen off</string>
+    <string name="measure_cancel">Cancel</string>
+    <string name="measure_close">Close</string>
+    <string name="measure_again">Measure again</string>
+    <string name="measure_waiting">Turn off the screen with the power button</string>
+    <string name="measure_waiting_left">Cancels in %1$d s</string>
+    <string name="measure_running">Measuring — don\'t turn on the screen</string>
+    <string name="measure_running_progress">%1$d of %2$d s</string>
+    <string name="measure_result_charging">Charging</string>
+    <string name="measure_result_drain">Drain</string>
+    <string name="measure_result_details">min %1$s · max %2$s · %3$d s</string>
+    <string name="measure_result_conditions">%1$s · at %2$s</string>
+    <string name="measure_failed">Measurement failed</string>
+    <string name="measure_fail_screen_not_off">The screen wasn\'t turned off within 30 s, so the measurement was cancelled.</string>
+    <string name="measure_fail_screen_on">The screen was turned on before the measurement ended — too few values for a result.</string>
+    <string name="measure_fail_unplugged">The charger was disconnected while measuring the charging, so the measurement stopped. Charging is measured only with the charger connected; without it you can start a drain measurement.</string>
+    <string name="measure_fail_plugged">The charger was connected while measuring the drain, so the measurement stopped. Drain is measured without the charger; with it you can start a charging measurement.</string>
+    <string name="measure_fail_no_current">The phone didn\'t report the battery current — nothing to compute a result from.</string>
+    <string name="measure_fail_timeout">The system stopped the measurement early.</string>
+    <string name="measure_channel">Measurement</string>
+    <string name="measure_notification_waiting">Turn off the screen — measuring the charging</string>
+    <string name="measure_notification_waiting_drain">Turn off the screen — measuring the drain</string>
+    <string name="measure_notification_running">Measuring the charging</string>
+    <string name="measure_notification_running_drain">Measuring the drain</string>
+    <string name="measure_notification_result">Charging: %1$s</string>
+    <string name="measure_notification_result_drain">Drain: %1$s</string>
+</resources>

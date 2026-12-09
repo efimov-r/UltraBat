@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ Copyright (c) 2026 UltraBat contributors
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+
+<resources>
+    <style name="Theme.UltraBat" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ub_dark_surface</item>
+    </style>
+</resources>

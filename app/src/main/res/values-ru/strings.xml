@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ Copyright (c) 2026 UltraBat contributors
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+
+<resources>
+    <string name="no_data">Нет данных об аккумуляторе</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+
+    <!-- Мощность -->
+    <string name="power_title">Мощность аккумулятора</string>
+    <string name="power_average">среднее за 10 с: %1$s</string>
+
+    <!-- Разделы и строки -->
+    <string name="section_charging">Зарядка</string>
+    <string name="section_battery">Аккумулятор</string>
+    <string name="label_fast_charging">Быстрая зарядка</string>
+    <string name="label_charge_rate">Скорость</string>
+    <string name="label_time_to_full">До полного</string>
+    <string name="label_level">Уровень</string>
+    <string name="label_temperature">Температура</string>
+    <string name="label_health">Здоровье</string>
+
+    <!-- Значения -->
+    <string name="status_charging">Заряжается</string>
+    <string name="status_discharging">Разряжается</string>
+    <string name="status_full">Заряжен</string>
+    <string name="status_not_charging">Не заряжается</string>
+    <string name="status_unknown">Неизвестно</string>
+    <string name="source_ac">Зарядное устройство</string>
+    <string name="source_usb">USB</string>
+    <string name="source_wireless">Беспроводная</string>
+    <string name="source_dock">Док-станция</string>
+    <string name="source_none">Не подключено</string>
+    <string name="health_good">Хорошее</string>
+    <string name="health_overheat">Перегрев</string>
+    <string name="health_dead">Неисправен</string>
+    <string name="health_over_voltage">Перенапряжение</string>
+    <string name="health_failure">Сбой</string>
+    <string name="health_cold">Переохлаждение</string>
+    <string name="health_unknown">Неизвестно</string>
+    <string name="thermal_none">без ограничения</string>
+    <string name="thermal_light">лёгкое ограничение</string>
+    <string name="thermal_moderate">среднее ограничение</string>
+    <string name="thermal_severe">сильное ограничение</string>
+    <string name="thermal_critical">критическое ограничение</string>
+
+    <!-- Единицы -->
+    <string name="value_ma">%1$s мА</string>
+    <string name="value_level_capacity">%1$d %% из ~%2$s мА·ч</string>
+    <string name="value_v">%1$s В</string>
+    <string name="value_w">%1$s Вт</string>
+    <string name="value_celsius">%1$s °C</string>
+    <string name="value_percent">%1$d %%</string>
+    <string name="value_percent_per_hour">%1$s %%/ч</string>
+    <string name="duration_h_min">%1$d ч %2$02d мин</string>
+    <string name="duration_min">%1$d мин</string>
+
+    <!-- Замер с выключенным экраном -->
+    <string name="measure_title">Замер с выключенным экраном</string>
+    <string name="measure_cancel">Отмена</string>
+    <string name="measure_close">Закрыть</string>
+    <string name="measure_again">Ещё раз</string>
+    <string name="measure_waiting">Нужно выключить экран кнопкой питания</string>
+    <string name="measure_waiting_left">Отмена через %1$d с</string>
+    <string name="measure_running">Идёт замер — экран включать нельзя</string>
+    <string name="measure_running_progress">%1$d из %2$d с</string>
+    <string name="measure_result_charging">Зарядка</string>
+    <string name="measure_result_drain">Расход</string>
+    <string name="measure_result_details">мин %1$s · макс %2$s · %3$d с</string>
+    <string name="measure_result_conditions">%1$s · в %2$s</string>
+    <string name="measure_failed">Замер не удался</string>
+    <string name="measure_fail_screen_not_off">За 30 с экран так и не выключили, поэтому замер отменён.</string>
+    <string name="measure_fail_screen_on">Экран включили до конца замера — значений для итога слишком мало.</string>
+    <string name="measure_fail_unplugged">Во время замера зарядки отключили зарядку, поэтому замер прерван. Зарядка меряется только с подключённой зарядкой, а без неё можно заново запустить замер расхода.</string>
+    <string name="measure_fail_plugged">Во время замера расхода подключили зарядку, поэтому замер прерван. Расход меряется без зарядки, а с зарядкой можно заново запустить замер зарядки.</string>
+    <string name="measure_fail_no_current">Телефон не отдал ток аккумулятора — посчитать итог не из чего.</string>
+    <string name="measure_fail_timeout">Система остановила замер раньше времени.</string>
+    <string name="measure_channel">Замер</string>
+    <string name="measure_notification_waiting">Нужно выключить экран — замер зарядки</string>
+    <string name="measure_notification_waiting_drain">Нужно выключить экран — замер расхода</string>
+    <string name="measure_notification_running">Идёт замер зарядки</string>
+    <string name="measure_notification_running_drain">Идёт замер расхода</string>
+    <string name="measure_notification_result">Зарядка: %1$s</string>
+    <string name="measure_notification_result_drain">Расход: %1$s</string>
+</resources>

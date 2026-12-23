@@ -22,7 +22,7 @@ import androidx.compose.ui.unit.dp
 import io.github.efimov_r.ultrabat.R
 import io.github.efimov_r.ultrabat.ui.compose.ubPressHighlight
 
-// Вертикальные отступы экрана — наибольшие: на низком экране они сжимаются (FitHeight в BatteryScreen.kt)
+// Вертикальные отступы экрана — наибольшие: на низком экране они сжимаются (FitHeight.kt)
 val UB_SIDE_PADDING = 24.dp // отступ содержимого экрана от краёв, как у окон mftlrs
 val UB_SECTION_GAP = 24.dp // сверху экрана, между заголовком, карточками и кнопкой
 val UB_CARD_PADDING = 16.dp // внутри карточки, как у «О программе» в mftlrs
@@ -35,7 +35,14 @@ val UB_DIALOG_PADDING = 24.dp // как у AlertDialog M3
 val UB_LINE_GAP = 8.dp // между строками текста
 val UB_BUTTON_GAP = 8.dp // между кнопками в ряду
 
-private val SHAPES = Shapes(
+// Образцы тем виджета, как в настройках UltraPing
+val UB_SWATCH_GAP = 8.dp
+val UB_SWATCH_HEIGHT = 64.dp
+val UB_SWATCH_RING_WIDTH = 2.dp // рамка выбранной темы
+val UB_SWATCH_RING_GAP = 4.dp // между рамкой и образцом
+val UB_SWATCH_BORDER = 1.dp
+
+private val SHAPES =Shapes(
     extraSmall = RoundedCornerShape(4.dp),
     small = RoundedCornerShape(8.dp),
     medium = RoundedCornerShape(12.dp), // карточки

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ Copyright (c) 2026 UltraBat contributors
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+
+<!-- Виджет рисует лаунчер, поэтому здесь XML, а не Compose. Темы (AirPodsTheme.kt) — те же, что у виджета UltraPing,
+     чтобы рядом смотрелись одинаково; от темы телефона, как и там, не зависят, поэтому values-night нет. В макетах —
+     «Сланцевая»: она по умолчанию -->
+<resources>
+    <!-- Светлая -->
+    <color name="airpods_light_background">@color/ub_light_surface_container</color>
+    <color name="airpods_light_text">@color/ub_light_on_surface</color>
+    <color name="airpods_light_text_secondary">@color/ub_light_on_surface_variant</color>
+    <color name="airpods_light_old">@color/ub_light_outline</color>
+    <color name="airpods_light_low">@color/ub_light_tertiary</color>
+    <color name="airpods_light_accent">@color/ub_light_primary</color>
+
+    <!-- Небо: градиент сверху вниз -->
+    <color name="airpods_sky_background">#346EBA</color>
+    <color name="airpods_sky_background_end">#558BBA</color>
+    <color name="airpods_sky_text">#FFFFFF</color>
+    <color name="airpods_sky_text_secondary">#E0EAF6</color>
+    <color name="airpods_sky_old">#B9CFE9</color>
+    <color name="airpods_sky_low">#FFD59A</color>
+    <color name="airpods_sky_accent">#FFFFFF</color>
+
+    <!-- Сланцевая: серо-синяя средней яркости -->
+    <color name="airpods_slate_background">#4A5A66</color>
+    <color name="airpods_slate_text">#F2F5F7</color>
+    <color name="airpods_slate_text_secondary">#CAD4DB</color>
+    <color name="airpods_slate_old">#A3AFB8</color>
+    <color name="airpods_slate_low">#FFC08A</color>
+    <color name="airpods_slate_accent">#8EE3CB</color>
+
+    <!-- Изумрудная: тёмно-зелёная -->
+    <color name="airpods_emerald_background">@color/ub_dark_primary_container</color>
+    <color name="airpods_emerald_text">#E6F5F0</color>
+    <color name="airpods_emerald_text_secondary">#A9CFC5</color>
+    <color name="airpods_emerald_old">#7FA59B</color>
+    <color name="airpods_emerald_low">#FFB77A</color>
+    <color name="airpods_emerald_accent">#7ADBC0</color>
+
+    <!-- Тёмная -->
+    <color name="airpods_dark_background">@color/ub_dark_surface_container</color>
+    <color name="airpods_dark_text">@color/ub_dark_on_surface</color>
+    <color name="airpods_dark_text_secondary">@color/ub_dark_on_surface_variant</color>
+    <color name="airpods_dark_old">#7D8A94</color>
+    <color name="airpods_dark_low">@color/ub_dark_tertiary</color>
+    <color name="airpods_dark_accent">@color/ub_dark_primary</color>
+
+    <style name="AirPodsWidget" />
+
+    <!-- clipToOutline: иначе лаунчер скругляет сам, узкий виджет — почти в «таблетку» -->
+    <style name="AirPodsWidget.Root">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/airpods_widget_bg_slate</item>
+        <item name="android:clipToOutline">true</item>
+    </style>
+
+    <style name="AirPodsWidget.Title">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="AirPodsWidget.Label">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/airpods_slate_text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="AirPodsWidget.Label.Charging">
+        <item name="android:layout_marginStart">3dp</item>
+        <item name="android:text">@string/airpods_widget_charging</item>
+        <item name="android:textColor">@color/airpods_slate_accent</item>
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <!-- Размер текста подбирается под место; для этого ширина и высота не wrap_content -->
+    <style name="AirPodsWidget.Value">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">28dp</item>
+        <item name="android:autoSizeMaxTextSize">20sp</item>
+        <item name="android:autoSizeMinTextSize">10sp</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:text">@string/value_unknown</item>
+        <item name="android:textColor">@color/airpods_slate_text</item>
+    </style>
+
+    <style name="AirPodsWidget.Value.Tall">
+        <item name="android:layout_height">32dp</item>
+        <item name="android:autoSizeMaxTextSize">26sp</item>
+    </style>
+</resources>

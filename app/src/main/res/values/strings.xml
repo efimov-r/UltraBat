@@ -88,4 +88,42 @@
     <string name="measure_notification_running_drain">Measuring the drain</string>
     <string name="measure_notification_result">Charging: %1$s</string>
     <string name="measure_notification_result_drain">Drain: %1$s</string>
+
+    <!-- Виджет AirPods -->
+    <string name="airpods_widget_name" translatable="false">AirPods</string>
+    <string name="airpods_widget_description">AirPods and case battery level</string>
+    <string name="airpods_widget_left">Left</string>
+    <string name="airpods_widget_right">Right</string>
+    <string name="airpods_widget_case">Case</string>
+    <string name="airpods_widget_charging" translatable="false">⚡\uFE0E</string>
+    <string name="airpods_widget_pods" translatable="false">%1$s/%2$s</string>
+    <string name="airpods_widget_disconnected">Not connected</string>
+    <string name="airpods_widget_no_data">no data</string>
+    <string name="airpods_widget_case_time">case %1$s</string>
+    <string name="airpods_widget_refreshing">Updating…</string>
+    <string name="airpods_widget_setup">Setup needed</string>
+
+    <!-- Настройка виджета AirPods -->
+    <string name="airpods_setup_title">AirPods widget</string>
+    <string name="airpods_setup_permission">The Nearby devices permission is needed to receive the battery level from AirPods over Bluetooth. Location is not used.</string>
+    <string name="airpods_setup_allow">Allow</string>
+    <string name="airpods_setup_not_found">No AirPods among the paired devices. Bluetooth has to be on and the AirPods paired with the phone in its settings.</string>
+    <string name="airpods_setup_devices">Earbuds</string>
+    <string name="airpods_setup_accuracy">Accuracy</string>
+    <string name="airpods_setup_retry">Retry</string>
+    <string name="airpods_setup_theme">Widget theme</string>
+    <string name="airpods_theme_light">Light</string>
+    <string name="airpods_theme_sky">Sky</string>
+    <string name="airpods_theme_slate">Slate</string>
+    <string name="airpods_theme_emerald">Emerald</string>
+    <string name="airpods_theme_dark">Dark</string>
+    <string name="airpods_theme_sample" translatable="false">85</string>
+    <string name="airpods_setup_background">Background work</string>
+    <string name="airpods_setup_background_restricted">The phone restricts UltraBat in the background: the battery level won\'t update by itself, only when the widget is tapped. In the settings, open Battery and choose Optimized.</string>
+    <string name="airpods_setup_open_settings">Open settings</string>
+    <string name="airpods_setup_done">Done</string>
+    <string name="airpods_keys_loading">Getting the keys…</string>
+    <string name="airpods_keys_ready" formatted="false">Keys received. Accuracy: 1%</string>
+    <string name="airpods_keys_not_connected" formatted="false">Keys not received: the AirPods are not connected. Accuracy will be 10%</string>
+    <string name="airpods_keys_failed" formatted="false">Keys not received. Accuracy will be 10%</string>
 </resources>

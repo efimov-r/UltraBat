@@ -86,4 +86,38 @@
     <string name="measure_notification_running_drain">Идёт замер расхода</string>
     <string name="measure_notification_result">Зарядка: %1$s</string>
     <string name="measure_notification_result_drain">Расход: %1$s</string>
+
+    <!-- Виджет AirPods -->
+    <string name="airpods_widget_description">Заряд AirPods и кейса</string>
+    <string name="airpods_widget_left">Левый</string>
+    <string name="airpods_widget_right">Правый</string>
+    <string name="airpods_widget_case">Кейс</string>
+    <string name="airpods_widget_disconnected">Не подключены</string>
+    <string name="airpods_widget_no_data">нет данных</string>
+    <string name="airpods_widget_case_time">кейс %1$s</string>
+    <string name="airpods_widget_refreshing">Обновление…</string>
+    <string name="airpods_widget_setup">Нужна настройка</string>
+
+    <!-- Настройка виджета AirPods -->
+    <string name="airpods_setup_title">Виджет AirPods</string>
+    <string name="airpods_setup_permission">Чтобы получать заряд AirPods по Bluetooth, нужно разрешение «Устройства поблизости». Местоположение не используется.</string>
+    <string name="airpods_setup_allow">Разрешить</string>
+    <string name="airpods_setup_not_found">Среди сопряжённых устройств нет AirPods. Нужно, чтобы Bluetooth был включён, а наушники — сопряжены с телефоном в его настройках.</string>
+    <string name="airpods_setup_devices">Наушники</string>
+    <string name="airpods_setup_accuracy">Точность</string>
+    <string name="airpods_setup_retry">Повторить</string>
+    <string name="airpods_setup_theme">Тема виджета</string>
+    <string name="airpods_theme_light">Светлая</string>
+    <string name="airpods_theme_sky">Небо</string>
+    <string name="airpods_theme_slate">Сланцевая</string>
+    <string name="airpods_theme_emerald">Изумрудная</string>
+    <string name="airpods_theme_dark">Тёмная</string>
+    <string name="airpods_setup_background">Работа в фоне</string>
+    <string name="airpods_setup_background_restricted">Телефон ограничил UltraBat работу в фоне: заряд не будет обновляться сам, только по нажатию на виджет. В настройках нужно открыть «Батарея» и выбрать «Оптимизировано».</string>
+    <string name="airpods_setup_open_settings">Открыть настройки</string>
+    <string name="airpods_setup_done">Готово</string>
+    <string name="airpods_keys_loading">Получаем ключи…</string>
+    <string name="airpods_keys_ready" formatted="false">Ключи получены. Точность — 1 %</string>
+    <string name="airpods_keys_not_connected" formatted="false">Ключи не получены: наушники не подключены. Точность будет 10 %</string>
+    <string name="airpods_keys_failed" formatted="false">Ключи не получены. Точность будет 10 %</string>
 </resources>

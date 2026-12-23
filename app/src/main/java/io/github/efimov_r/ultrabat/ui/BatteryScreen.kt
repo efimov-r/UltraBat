@@ -22,25 +22,22 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.layout.SubcomposeLayout
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.PreviewLightDark
-import androidx.compose.ui.unit.Constraints
-import androidx.compose.ui.unit.Dp
 import io.github.efimov_r.ultrabat.BatteryUiState
 import io.github.efimov_r.ultrabat.R
 import io.github.efimov_r.ultrabat.battery.BatterySnapshot
 import io.github.efimov_r.ultrabat.battery.FormatUtil
 import io.github.efimov_r.ultrabat.measure.MeasureFailure
 import io.github.efimov_r.ultrabat.measure.MeasureState
+import io.github.efimov_r.ultrabat.ui.compose.FitHeight
 import io.github.efimov_r.ultrabat.ui.compose.UbButton
 import io.github.efimov_r.ultrabat.ui.compose.UbCard
+import io.github.efimov_r.ultrabat.ui.compose.gap
 import io.github.efimov_r.ultrabat.ui.theme.UB_CARD_PADDING
 import io.github.efimov_r.ultrabat.ui.theme.UB_CARD_VERTICAL_PADDING
 import io.github.efimov_r.ultrabat.ui.theme.UB_ROW_GAP
@@ -48,11 +45,6 @@ import io.github.efimov_r.ultrabat.ui.theme.UB_ROW_VERTICAL_PADDING
 import io.github.efimov_r.ultrabat.ui.theme.UB_SECTION_GAP
 import io.github.efimov_r.ultrabat.ui.theme.UB_SIDE_PADDING
 import io.github.efimov_r.ultrabat.ui.theme.UbTheme
-
-private const val FIT_SAFETY_PX = 8 // запас на округление отступов до пикселей
-
-// Доля вертикальных отступов: 1 — обычные, меньше — экран не помещается по высоте (FitHeight)
-private val LocalGapScale = compositionLocalOf { 1f }
 
 // Единственный экран: «Аккумулятор» с мощностью крупно, «Зарядка», кнопка замера. Без прокрутки, высота не меняется;
 // замер — во всплывающем окне
@@ -103,37 +95,6 @@ fun BatteryScreen(
 
     MeasureDialog(measure, onStart = onStartMeasure, onCancel = onCancelMeasure, onClose = onCloseMeasure)
 }
-
-// Без прокрутки: если с обычными отступами экран не помещается по высоте, вертикальные отступы (gap) сжимаются ровно
-// настолько, насколько нужно; если места больше — оно остаётся внизу. content — один Column
-@Composable
-private fun FitHeight(modifier: Modifier, content: @Composable () -> Unit) {
-    SubcomposeLayout(modifier) { constraints ->
-        val loose = constraints.copy(minWidth = 0, minHeight = 0, maxHeight = Constraints.Infinity)
-        fun measureAt(slot: String, scale: Float) =
-            subcompose(slot) { CompositionLocalProvider(LocalGapScale provides scale, content = content) }.map { it.measure(loose) }
-
-        var placeables = measureAt("full", 1f)
-        val fullHeight = placeables.sumOf { it.height }
-        if (fullHeight > constraints.maxHeight) {
-            val minHeight = measureAt("min", 0f).sumOf { it.height }
-            val free = constraints.maxHeight - minHeight - FIT_SAFETY_PX
-            val scale = if (fullHeight > minHeight) (free.toFloat() / (fullHeight - minHeight)).coerceIn(0f, 1f) else 0f
-            placeables = measureAt("fit", scale)
-        }
-
-        layout(constraints.maxWidth, constraints.maxHeight) {
-            var y = 0
-            placeables.forEach {
-                it.placeRelative(0, y)
-                y += it.height
-            }
-        }
-    }
-}
-
-@Composable
-private fun gap(value: Dp): Dp = value * LocalGapScale.current
 
 // Мощность аккумулятора крупно: ток × напряжение аккумулятора, не зависит от напряжения зарядки и уровня заряда.
 // Все строки есть всегда — высота не скачет

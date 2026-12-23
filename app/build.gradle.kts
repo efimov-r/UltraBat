@@ -41,6 +41,10 @@ dependencies {
     implementation("androidx.activity:activity-compose:1.13.0")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:$lifecycleVersion")
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:$lifecycleVersion")
+    implementation("androidx.work:work-runtime:2.12.0")
+
+    // Прямое соединение с AirPods за ключами: публичного API нет
+    implementation("org.lsposed.hiddenapibypass:hiddenapibypass:6.2")
 
     // Compose
     implementation(platform("androidx.compose:compose-bom:$composeBomVersion"))

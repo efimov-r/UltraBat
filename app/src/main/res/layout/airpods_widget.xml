@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  ~ Copyright (c) 2026 UltraBat contributors
+  ~ SPDX-License-Identifier: GPL-3.0-or-later
+  -->
+
+<!-- Ширина от 2: значения в ряд, внизу строка состояния -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    style="@style/AirPodsWidget.Root"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <LinearLayout style="@style/AirPodsWidget.Title">
+
+                <TextView
+                    android:id="@+id/airpods_left_label"
+                    style="@style/AirPodsWidget.Label"
+                    android:text="@string/airpods_widget_left" />
+
+                <TextView
+                    android:id="@+id/airpods_left_charging"
+                    style="@style/AirPodsWidget.Label.Charging" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/airpods_left"
+                style="@style/AirPodsWidget.Value" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <LinearLayout style="@style/AirPodsWidget.Title">
+
+                <TextView
+                    android:id="@+id/airpods_right_label"
+                    style="@style/AirPodsWidget.Label"
+                    android:text="@string/airpods_widget_right" />
+
+                <TextView
+                    android:id="@+id/airpods_right_charging"
+                    style="@style/AirPodsWidget.Label.Charging" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/airpods_right"
+                style="@style/AirPodsWidget.Value" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <LinearLayout style="@style/AirPodsWidget.Title">
+
+                <TextView
+                    android:id="@+id/airpods_case_label"
+                    style="@style/AirPodsWidget.Label"
+                    android:text="@string/airpods_widget_case" />
+
+                <TextView
+                    android:id="@+id/airpods_case_charging"
+                    style="@style/AirPodsWidget.Label.Charging" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/airpods_case"
+                style="@style/AirPodsWidget.Value" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/airpods_status"
+        style="@style/AirPodsWidget.Label"
+        android:text="@string/airpods_widget_name" />
+</LinearLayout>

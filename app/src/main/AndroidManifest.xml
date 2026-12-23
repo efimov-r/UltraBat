@@ -13,6 +13,15 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
+    <!-- Виджет AirPods: сопряжённые наушники и их маячки; спрашивается в окне настройки виджета -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
+    <uses-feature
+        android:name="android.hardware.bluetooth_le"
+        android:required="false" />
+
     <application
         android:allowBackup="false"
         android:icon="@mipmap/launcher_icon"
@@ -34,5 +43,38 @@
             android:name=".measure.MeasureService"
             android:exported="false"
             android:foregroundServiceType="shortService" />
+
+        <activity
+            android:name=".airpods.AirPodsSetupActivity"
+            android:exported="false"
+            android:label="@string/airpods_setup_title"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".airpods.AirPodsWidget"
+            android:exported="false"
+            android:label="@string/airpods_widget_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/airpods_widget_info" />
+        </receiver>
+
+        <!-- exported: события шлёт процесс Bluetooth, а не система. Выключен, пока нет виджета (AirPodsReceiver.setEnabled) -->
+        <receiver
+            android:name=".airpods.AirPodsReceiver"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.bluetooth.device.action.ACL_CONNECTED" />
+                <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED" />
+            </intent-filter>
+        </receiver>
     </application>
 </manifest>
